@@ -1,4 +1,8 @@
-# 🌐 AKGPT & FullAI - Полная документация ИИ моделей
+# AKGPT и FullAI
+
+Собрал шлюз для запросов к моделям и документацию к Python-библиотеке AKGPT. Ниже — методы API и примеры обращений.
+
+`#api` `#python` `#модели`
 
 [![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
